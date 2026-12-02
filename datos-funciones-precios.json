@@ -17,33 +17,5 @@
       "titulo": "Inventario",
       "detalle": "Egresos de stock por ventas, con ajustes manuales opcionales de ingreso y egreso"
     }
-  ],
-  "extrasPlanes": {
-    "1": {
-      "incluye": [
-        "Funciones generales incluidas"
-      ]
-    },
-    "2": {
-      "incluye": [
-        "Funciones generales incluidas"
-      ]
-    },
-    "3": {
-      "incluye": [
-        "Funciones generales incluidas"
-      ]
-    },
-    "4": {
-      "incluye": [
-        "Funciones generales incluidas"
-      ],
-      "incluyeAdemas": [
-        "Factura de compra",
-        "Facturación Offline (sin Internet)",
-        "Registro de actividad",
-        "Control Inventario completo (Resultado de compras, ventas y ajustes manuales)"
-      ]
-    }
-  }
+  ]
 }
