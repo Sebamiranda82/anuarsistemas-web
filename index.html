@@ -3,291 +3,229 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anuar Sistemas — Sistemas de gestión para Pymes y Emprendedores</title>
+<title>Anuar Sistemas — Facturación electrónica SRI para ferreterías y Pymes</title>
+<meta name="description" content="Sistema de facturación electrónica SRI para ferreterías y Pymes de Ecuador. Pruebe 30 facturas gratis. Soporte humano. Programas listos y a medida.">
+<link rel="canonical" href="https://anuarsistemas.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anuar Sistemas — Facturación electrónica SRI para ferreterías y Pymes">
+<meta property="og:description" content="Facture sin complicaciones. Pruebe 30 facturas gratis. Soporte humano.">
+<meta property="og:url" content="https://anuarsistemas.com/">
+<meta property="og:image" content="https://anuarsistemas.com/img/og-anuar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B1815">
+<link rel="icon" href="logo-anuar.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#1B1815;
-    --surface:#252019;
-    --surface2:#2E2820;
-    --text:#F3ECE0;
-    --muted:#A89A88;
-    --rust:#C1571F;
-    --rust-dim:#8A3E16;
-    --brass:#C9A227;
-    --olive:#6E8F5C;
-    --border:#3A332A;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:'Inter',sans-serif;
-    line-height:1.5;
-    overflow-x:hidden;
-  }
-  /* textura sutil tipo plano industrial */
-  body::before{
-    content:'';
-    position:fixed;inset:0;
-    background-image:
-      linear-gradient(var(--border) 1px, transparent 1px),
-      linear-gradient(90deg, var(--border) 1px, transparent 1px);
-    background-size:64px 64px;
-    opacity:.08;
-    pointer-events:none;
-    z-index:0;
-  }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;position:relative;z-index:1;}
-
-  /* ── NAV ── */
-  nav{
-    display:flex;align-items:center;justify-content:space-between;
-    padding:28px 0;
-  }
-  .brand{
-    font-family:'Archivo Black',sans-serif;
-    font-size:1.05rem;letter-spacing:.02em;
-    color:var(--text);text-decoration:none;
-  }
-  .brand span{color:var(--rust);}
-  nav a.navlink{
-    color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:500;
-    margin-left:28px;transition:color .2s;
-  }
-  nav a.navlink:hover{color:var(--text);}
-
-  /* ── HERO ── */
-  .hero{padding:88px 0 96px;}
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--brass);
-    display:flex;align-items:center;gap:10px;margin-bottom:28px;
-  }
-  .eyebrow::before{content:'';width:22px;height:1px;background:var(--brass);}
-  h1{
-    font-family:'Archivo Black',sans-serif;
-    font-size:clamp(2.4rem,7vw,4.6rem);
-    line-height:.98;letter-spacing:-.01em;
-    color:var(--text);
-    max-width:11ch;
-  }
-  h1 em{
-    font-family:'Fraunces',serif;font-style:italic;font-weight:500;
-    color:var(--rust);
-  }
-  .hero-sub{
-    font-family:'Fraunces',serif;font-style:italic;font-weight:500;
-    font-size:1.3rem;color:var(--muted);
-    max-width:34ch;margin-top:24px;
-  }
-  .hero-support{
-    font-family:'IBM Plex Mono',monospace;font-size:.82rem;
-    color:var(--brass);letter-spacing:.03em;
-    margin-top:16px;
-  }
-  .hero-cta{
-    display:flex;gap:16px;margin-top:44px;flex-wrap:wrap;
-  }
-  .btn{
-    font-family:'Inter',sans-serif;font-weight:600;font-size:.88rem;
-    padding:14px 26px;border-radius:4px;text-decoration:none;
-    display:inline-flex;align-items:center;gap:8px;
-    transition:transform .15s, background .15s;
-  }
-  .btn-primary{background:var(--rust);color:#100D0A;}
-  .btn-primary:hover{background:#D6641F;transform:translateY(-2px);}
-  .btn-ghost{border:1px solid var(--border);color:var(--text);}
-  .btn-ghost:hover{border-color:var(--brass);color:var(--brass);transform:translateY(-2px);}
-
-  /* ── SECTION LABEL ── */
-  .section{padding:80px 0;border-top:1px solid var(--border);}
-  .sec-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:44px;}
-  .sec-eyebrow{
-    font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.12em;
-    text-transform:uppercase;color:var(--brass);
-  }
-  .sec-title{font-family:'Archivo Black',sans-serif;font-size:clamp(1.6rem,4vw,2.3rem);}
-  .sec-note{font-family:'Fraunces',serif;font-style:italic;color:var(--muted);font-size:1rem;max-width:32ch;text-align:right;}
-
-  /* ── FICHAS (signature element) ── */
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-  .grid.services{grid-template-columns:repeat(2,1fr);}
-  .tag{
-    background:var(--surface);
-    border:1px solid var(--border);
-    border-radius:6px;
-    padding:26px 22px 22px;
-    position:relative;
-    transition:transform .25s, border-color .25s, background .25s;
-  }
-  .tag:hover{transform:rotate(-.6deg) translateY(-3px);border-color:var(--rust-dim);background:var(--surface2);}
-  .tag::before{
-    /* agujero de ficha de ferreteria */
-    content:'';
-    position:absolute;top:16px;left:16px;
-    width:9px;height:9px;border-radius:50%;
-    background:var(--bg);
-    border:1px solid var(--border);
-  }
-  .tag-code{
-    font-family:'IBM Plex Mono',monospace;font-size:.68rem;
-    color:var(--muted);letter-spacing:.08em;
-    margin-left:26px;margin-bottom:14px;display:block;
-  }
-  .tag-name{
-    font-family:'Archivo Black',sans-serif;font-size:1.15rem;
-    margin-bottom:10px;color:var(--text);
-  }
-  .tag-desc{font-size:.88rem;color:var(--muted);line-height:1.55;margin-bottom:20px;min-height:60px;}
-  .tag-link{
-    font-family:'IBM Plex Mono',monospace;font-size:.76rem;
-    color:var(--rust);text-decoration:none;
-    display:inline-flex;align-items:center;gap:6px;
-  }
-  .tag-link:hover{color:var(--brass);}
-  .tag-link.disabled{color:var(--muted);pointer-events:none;}
-  /* BOTON_DEMO_V1: botón grande de la demo gratis */
-  .tag-link.tag-demo{
-    display:flex;justify-content:center;width:100%;box-sizing:border-box;
-    background:var(--rust);color:#100D0A;font-weight:700;
-    font-size:1.1rem;padding:16px 22px;border-radius:10px;gap:10px;
-    box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .2s,background .2s;
-  }
-  .tag-link.tag-demo:hover{background:#D6641F;color:#100D0A;transform:translateY(-2px);}
-  .tag-link.tag-demo svg{width:18px;height:18px;}
-  .tag-link svg{width:12px;height:12px;transition:transform .2s;}
-  .tag-link:hover svg{transform:translateX(3px);}
-
-  /* ── BITÁCORA (trayectoria) ── */
-  .log{
-    border-left:1px solid var(--border);
-    padding-left:28px;
-    display:flex;flex-direction:column;gap:26px;
-    max-width:620px;
-  }
-  .log-row{position:relative;display:flex;gap:20px;align-items:baseline;}
-  .log-row::before{
-    content:'';position:absolute;left:-33px;top:6px;
-    width:9px;height:9px;border-radius:50%;
-    background:var(--bg);border:1.5px solid var(--rust);
-  }
-  .log-year{
-    font-family:'IBM Plex Mono',monospace;font-size:.78rem;font-weight:600;
-    color:var(--brass);min-width:44px;flex-shrink:0;
-  }
-  .log-text{font-size:.92rem;color:var(--muted);line-height:1.6;max-width:52ch;}
-
-  /* ── FOOTER ── */
-  footer{
-    border-top:1px solid var(--border);
-    padding:48px 0 40px;
-    display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;
-  }
-  .footer-brand{font-family:'Archivo Black',sans-serif;font-size:.95rem;}
-  .footer-note{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);}
-  .footer-cta{
-    font-family:'Fraunces',serif;font-style:italic;font-size:1.05rem;color:var(--text);
-  }
-  .footer-cta a{color:var(--rust);text-decoration:none;border-bottom:1px solid var(--rust-dim);}
-
-  @media (max-width:760px){
-    .grid, .grid.services{grid-template-columns:1fr;}
-    .sec-head{flex-direction:column;align-items:flex-start;}
-    .sec-note{text-align:left;}
-    nav a.navlink{margin-left:18px;}
-  }
-
-  a:focus-visible, button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;}
-</style>
-<link rel="stylesheet" href="beneficios.css">
-<script src="beneficios.js" defer></script>
+<link rel="stylesheet" href="landing.css">
 <link rel="stylesheet" href="tema-claro.css">
-<script src="tema-toggle.js"></script>
 <link rel="stylesheet" href="funciones-precios.css">
+<script>document.documentElement.className+=' js';</script>
+<script src="tema-toggle.js"></script>
 <script src="funciones-precios.js" defer></script>
+<script src="landing.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Anuar Sistemas","url":"https://anuarsistemas.com","logo":"https://anuarsistemas.com/logo-anuar.png","email":"contacto@anuarsistemas.com","telephone":"+5491140807055","areaServed":["EC","AR"]}</script>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<div class="wrap">
-  <nav>
-    <a href="#top" class="brand" style="display:flex;align-items:center;gap:8px;"><img src="logo-anuar.png" alt="Anuar Sistemas" style="width:32px;height:32px;border-radius:50%;">ANUAR <span>SISTEMAS</span></a>
-    <div>
-      <a href="#programas" class="navlink">Programas</a>
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="logo-anuar.png" alt="" width="32" height="32">ANUAR <span>SISTEMAS</span></a>
+    <nav class="nav-links" id="menu" aria-label="Principal">
+      <a href="#programa" class="navlink">Programa</a>
       <a href="#funciones" class="navlink">Funciones</a>
-      <a href="#trayectoria" class="navlink">Trayectoria</a>
+      <a href="#como" class="navlink">Cómo empezar</a>
       <a href="#planes" class="navlink">Planes</a>
+      <a href="#preguntas" class="navlink">Preguntas</a>
       <a href="#contacto" class="navlink">Contacto</a>
-      <button id="btnTemaAnuar" onclick="toggleTemaAnuar()" style="background:none;border:1px solid var(--border);border-radius:6px;color:var(--text);cursor:pointer;padding:4px 10px;font-size:.95rem;">🌙</button>
+    </nav>
+    <div class="nav-der">
+      <a class="btn btn-primary btn-sm nav-cta" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Probar gratis</a>
+      <button id="btnTemaAnuar" onclick="toggleTemaAnuar()" aria-label="Cambiar entre modo claro y oscuro">🌙</button>
+      <button class="nav-toggle" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
     </div>
-  </nav>
+  </div>
+</header>
 
-  <section class="hero" id="top">
-    <div class="eyebrow">Guayaquil, Ecuador</div>
-    <h1>Sistemas de gestión<br>para <em>Pymes</em> y <em>Emprendedores</em></h1>
-    <p class="hero-sub">Programas enlatados y a medida.</p>
-    <p class="hero-support">🧑 Soporte humano. No robot, no agente, no IA</p>
-  </section>
-
-  <section class="section" id="programas">
-    <div class="grid">
-      <div class="tag">
-        <span class="tag-code">SIS-001 / FERRETERÍA</span>
-        <div class="tag-name">Sistema para Ferretería (y rubros afines)</div>
-        <a href="https://ferreteria.anuarsistemas.com/?demo=1" class="tag-link tag-demo" target="_blank" rel="noopener">Ver demo en vivo GRATIS
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="funciones">
-    <div class="sec-head">
-      <div>
-        <h2 class="sec-title">Funciones generales</h2>
-      </div>
-      <p class="sec-note">Facturación SRI completa, gestión de negocio, y un plan para cada tamaño.</p>
-    </div>
-    <div id="lista-funciones"></div>
-    <div id="planes"></div>
-    <div id="lista-planes"></div>
-    <p style="text-align:center;margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:.82rem;color:var(--muted);">Precios con IVA incluido</p>
-  </section>
-
-  <section class="section" id="trayectoria">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Desde 2004</div>
-        <h2 class="sec-title">Nuestra trayectoria</h2>
-      </div>
-    </div>
-    <div class="log">
-      <p style="font-size:1rem;line-height:1.8;max-width:62ch;color:var(--muted);">
-        <strong style="color:var(--text);">2004.</strong> Inicio en manejo de sistemas de facturación.
-        <strong style="color:var(--text);">2006.</strong> Desarrollo web.
-        <strong style="color:var(--text);">2008.</strong> Formación  en Visual Basic 6.0 y analisis de Sistemas.
-        <strong style="color:var(--text);">2010 en adelante...</strong> Desarrollo de complementos MS Excel y Access para aplicaciones empresariales de Facturación e implementación de tecnologías PHP y MySQL.
-        <br><br>
-        <strong style="color:var(--rust);">20 años administrando sistemas de facturación.</strong>
-      </p>
-    </div>
-  </section>
-
-  <footer id="contacto">
+<main id="contenido">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
     <div>
-      <div class="footer-brand">ANUAR SISTEMAS</div>
-      <div class="footer-note">anuarsistemas.com</div>
-      <div class="footer-note" style="margin-top:6px;">Presencia en Argentina 🇦🇷 y Ecuador 🇪🇨</div>
+      <div class="eyebrow">Guayaquil, Ecuador · Argentina</div>
+      <h1>Facture su ferretería <em>sin complicaciones</em></h1>
+      <p class="hero-sub">Facturación electrónica SRI, inventario, clientes y vendedores en un solo sistema. Desde el celular o la computadora.</p>
+      <div class="chips">
+        <span class="chip"><i>✓</i>30 facturas gratis</span>
+        <span class="chip"><i>✓</i>Soporte humano</span>
+        <span class="chip"><i>✓</i>Negocio Popular y RIMPE</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#funciones">Ver funciones</a>
+      </div>
+      <p class="hero-support">🧑 Soporte humano. No robot, no agente, no IA</p>
     </div>
-    <p class="footer-cta">¿Hablamos? <a href="mailto:contacto@anuarsistemas.com">contacto@anuarsistemas.com</a></p>
-    <p class="footer-cta"><a href="https://wa.me/5491140807055" target="_blank" rel="noopener">WhatsApp</a></p>
-    <p class="footer-note" style="margin-top:14px;">Atención personalizada: Lunes a sábado, 8 a 12hs</p>
-  </footer>
-</div>
+    <div class="mock">
+      <span class="mock-label">Comercio de demostración</span>
+      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>ferreteria.anuarsistemas.com</span></div>
+        <img src="img/app-presupuesto-pc.webp" width="1500" height="1055" alt="Pantalla de presupuesto y factura del sistema, en la computadora"></div>
+      <div class="phone"><img src="img/app-menu-cel.webp" width="560" height="1212" alt="Menú del sistema en el celular"></div>
+    </div>
+  </div>
+</section>
 
+<section class="section" id="programa">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-eyebrow">Programa</div><h2 class="sec-title">Un sistema pensado para la ferretería</h2><p class="sec-lead">Y para rubros afines: cualquier negocio que venda productos con stock y facture con el SRI.</p></div>
+    <div class="grid grid-2">
+      <div class="tag rv"><span class="tag-code">SIS-001 / FERRETERÍA</span><div class="tag-name">Sistema para Ferretería (y rubros afines)</div><p class="tag-desc">Facturación SRI, productos, clientes, inventario y vendedores. Pruébelo ahora con la demo en vivo.</p><a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo GRATIS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="tag rv"><span class="tag-code">SIS-00X / A MEDIDA</span><div class="tag-name">Programa a medida</div><p class="tag-desc">¿Su negocio necesita algo distinto? Lo desarrollamos según su forma de trabajar.</p><a class="btn btn-ghost" href="#contacto">Cuéntenos su idea</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="funciones">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-eyebrow">Funciones</div><h2 class="sec-title">Todo lo que necesita para vender y facturar</h2><p class="sec-lead">Doce funciones para llevar su negocio en un solo sistema.</p></div>
+    <div class="grid grid-3">
+      <article class="feat rv"><span class="feat-n">01</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></div><h3>Facturación electrónica SRI</h3><p>Emite facturas autorizadas por el SRI, con clave de acceso y envío automático.</p></article>
+      <article class="feat rv"><span class="feat-n">02</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h7l4 4v11H8z"/><path d="M5 7v14h11"/></svg></div><h3>Todos los comprobantes</h3><p>Proforma, factura, nota de crédito, nota de débito, guía de remisión y retención.</p></article>
+      <article class="feat rv"><span class="feat-n">03</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg></div><h3>Productos y precios</h3><p>Catálogo con código, stock y precio. El precio con IVA se calcula solo.</p></article>
+      <article class="feat rv"><span class="feat-n">04</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M7 9v6M11 9v6M15 9v6"/></svg></div><h3>Código de barras<span class="badge">Plan Full</span></h3><p>Escanee con la cámara del celular o con pistola lectora.</p></article>
+      <article class="feat rv"><span class="feat-n">05</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3>Clientes con RUC</h3><p>Escriba el RUC o la cédula y los datos del cliente se completan.</p></article>
+      <article class="feat rv"><span class="feat-n">06</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Inventario</h3><p>Cada venta descuenta stock. Ajustes manuales de ingreso y egreso cuando los necesite.</p></article>
+      <article class="feat rv"><span class="feat-n">07</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/></svg></div><h3>Compras y proveedores<span class="badge">Plan Full</span></h3><p>Registre facturas de compra y controle el inventario completo.</p></article>
+      <article class="feat rv"><span class="feat-n">08</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.3 1.2-2 2.5-2s2.5.7 2.5 2-1.2 1.8-2.5 2-2.5.7-2.5 2 1.2 2 2.5 2 2.5-.7 2.5-2"/></svg></div><h3>Vendedores y comisiones</h3><p>Asigne ventas a cada vendedor y consulte su comisión.</p></article>
+      <article class="feat rv"><span class="feat-n">09</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div><h3>Usuarios y roles</h3><p>Cada persona con su acceso. Registro de actividad en el plan Full.</p></article>
+      <article class="feat rv"><span class="feat-n">10</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Impresión y envío</h3><p>Imprima en A4 o ticket, o envíe el PDF por correo o WhatsApp.</p></article>
+      <article class="feat rv"><span class="feat-n">11</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0120 0M5 13a10 10 0 0114 0M8.5 16.5a5 5 0 017 0"/><path d="M4 4l16 16"/></svg></div><h3>Facture sin Internet<span class="badge">Plan Full</span></h3><p>Siga vendiendo si se corta la conexión y sincronice después.</p></article>
+      <article class="feat rv"><span class="feat-n">12</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><h3>Reportes</h3><p>Consulte la información de su negocio para decidir con datos.</p></article>
+    </div>
+    <div class="panel rv"><h3>Incluido en todos los planes</h3><div id="lista-funciones"></div></div>
+  </div>
+</section>
+
+<section class="section" id="pantallas">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-eyebrow">Así se ve</div><h2 class="sec-title">Pantallas reales del sistema</h2><p class="sec-lead">Capturas del programa con datos de demostración.</p></div>
+    <div class="show rv">
+      <div class="show-txt"><h3>Presupuesto que se convierte en factura</h3><p>Arme el presupuesto con el cliente y, cuando lo acepta, pásalo a factura sin volver a cargar nada.</p><ul><li>Datos del cliente por RUC o cédula</li><li>Precio con IVA automático</li><li>PDF por correo o WhatsApp</li></ul></div>
+      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>Presupuesto</span></div><img src="img/app-presupuesto-pc.webp" width="1500" height="1055" loading="lazy" alt="Presupuesto en la computadora"></div>
+    </div>
+    <div class="show rev rv">
+      <div class="show-txt"><h3>Productos y stock a la vista</h3><p>Busque, filtre y controle el stock de su catálogo desde cualquier pantalla.</p><ul><li>Código, precio y existencias</li><li>Lector de código de barras (plan Full)</li></ul></div>
+      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>Productos</span></div><img src="img/app-productos-pc.webp" width="1500" height="938" loading="lazy" alt="Lista de productos en la computadora"></div>
+    </div>
+    <div class="show rv">
+      <div class="show-txt"><h3>En el celular, con una barra a mano</h3><p>Una barra inferior fija lleva a Inicio, Productos, Facturar y Clientes con un toque. El resto está en «Más».</p><ul><li>Pensado para usar con una mano</li><li>Modo claro u oscuro</li></ul></div>
+      <div class="duo"><div class="phone"><img src="img/app-productos-cel.webp" width="560" height="1212" loading="lazy" alt="Productos en el celular"></div><div class="phone"><img src="img/app-mas-cel.webp" width="560" height="1212" loading="lazy" alt="Menú Más en el celular"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="como">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-eyebrow">Cómo empezar</div><h2 class="sec-title">En tres pasos</h2></div>
+    <div class="grid grid-3">
+      <div class="paso rv"><div class="paso-n">1</div><h3>Pruebe gratis</h3><p>Mire la demo o cree su cuenta: 30 facturas en 30 días para probar con su negocio.</p></div>
+      <div class="paso rv"><div class="paso-n">2</div><h3>Cargue sus datos</h3><p>Productos y clientes, desde un archivo Excel o a mano.</p></div>
+      <div class="paso rv"><div class="paso-n">3</div><h3>Empiece a facturar</h3><p>Emita su primera factura electrónica. Si necesita ayuda, le respondemos personas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cifras" hidden><div class="wrap"><div class="sec-head centrado"><div class="sec-eyebrow">En números</div><h2 class="sec-title">Resultados</h2></div><div class="cifras" id="cifras-lista"></div></div></section>
+<section class="section" id="clientes" hidden><div class="wrap"><div class="sec-head centrado"><div class="sec-eyebrow">Confían en nosotros</div><h2 class="sec-title">Nuestros clientes</h2></div><div class="clientes" id="clientes-lista"></div></div></section>
+<section class="section" id="testimonios" hidden><div class="wrap"><div class="sec-head centrado"><div class="sec-eyebrow">Opiniones</div><h2 class="sec-title">Lo que dicen quienes lo usan</h2></div><div class="grid grid-3" id="testimonios-lista"></div></div></section>
+
+<section class="section" id="trayectoria">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-eyebrow">Desde 2004</div><h2 class="sec-title">Nuestra trayectoria</h2></div>
+    <div class="log">
+      <div class="log-row"><span class="log-year">2004</span><span class="log-text">Inicio en manejo de sistemas de facturación.</span></div>
+      <div class="log-row"><span class="log-year">2006</span><span class="log-text">Desarrollo web.</span></div>
+      <div class="log-row"><span class="log-year">2008</span><span class="log-text">Formación en Visual Basic 6.0 y análisis de sistemas.</span></div>
+      <div class="log-row"><span class="log-year">2010 en adelante</span><span class="log-text">Complementos de MS Excel y Access para aplicaciones empresariales de facturación, y tecnologías PHP y MySQL.</span></div>
+    </div>
+    <p class="log-total">20 años administrando sistemas de facturación.</p>
+  </div>
+</section>
+
+<section class="section" id="planes">
+  <div class="wrap">
+    <div class="sec-head centrado"><div class="sec-eyebrow">Planes</div><h2 class="sec-title">Un plan para cada tamaño de negocio</h2><p class="sec-lead">Pago anual. Empiece gratis.</p></div>
+    <div id="lista-planes"></div>
+    <p class="nota-precios">Precios en USD por año, con IVA incluido</p>
+  </div>
+</section>
+
+<section class="section" id="preguntas">
+  <div class="wrap">
+    <div class="sec-head centrado"><div class="sec-eyebrow">Preguntas</div><h2 class="sec-title">Preguntas frecuentes</h2></div>
+    <div class="faq">
+      <details class="rv"><summary>¿Puedo probarlo antes de pagar?</summary><p>Sí. Hay una demo en vivo gratuita y un plan Gratis de 30 facturas en 30 días para probar con su propio negocio.</p></details>
+      <details class="rv"><summary>¿Las facturas quedan autorizadas por el SRI?</summary><p>Sí. El sistema emite facturación electrónica y trabaja con el SRI de Ecuador.</p></details>
+      <details class="rv"><summary>¿Funciona en el celular y en la computadora?</summary><p>Sí. Se usa desde el navegador, en el celular o en la computadora, con la misma información en ambos.</p></details>
+      <details class="rv"><summary>¿Puedo facturar sin Internet?</summary><p>Sí, con el plan Full: puede seguir emitiendo y se sincroniza cuando vuelve la conexión.</p></details>
+      <details class="rv"><summary>¿Cuánto cuesta y qué incluyen los precios?</summary><p>Los planes son anuales y los precios incluyen IVA. Los valores vigentes están en la sección Planes.</p></details>
+      <details class="rv"><summary>¿Hay soporte?</summary><p>Sí, soporte humano: atendemos personalmente de lunes a sábado, de 8 a 12 hs, por WhatsApp o correo.</p></details>
+      <details class="rv"><summary>¿Hacen programas a medida?</summary><p>Sí. Además de los programas listos, desarrollamos sistemas a medida para Pymes y emprendedores.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="medida">
+  <div class="wrap">
+    <div class="medida rv">
+      <div><h2>¿Necesita algo que no existe? Lo hacemos a medida.</h2><p>Desarrollamos sistemas de gestión para Pymes y emprendedores, con la tecnología que su negocio necesita.</p></div>
+      <div><ul><li>Sistemas de facturación y gestión</li><li>Complementos para Excel y Access</li><li>Sitios y aplicaciones web</li></ul><p><a class="btn btn-primary" href="#contacto" style="margin-top:8px">Pedir presupuesto</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contacto">
+  <div class="wrap contacto">
+    <div>
+      <div class="sec-eyebrow">Contacto</div><h2 class="sec-title">Hablemos</h2>
+      <p class="sec-lead">Escríbanos y le respondemos personalmente.</p>
+      <div class="dato"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><div><b>WhatsApp</b><a href="https://wa.me/5491140807055" target="_blank" rel="noopener">+54 9 11 4080-7055</a></div></div>
+      <div class="dato"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><b>Correo</b><a href="mailto:contacto@anuarsistemas.com">contacto@anuarsistemas.com</a></div></div>
+      <div class="dato"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Atención</b><span>Lunes a sábado, 8 a 12 hs</span></div></div>
+      <div class="dato"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><b>Presencia</b><span>Ecuador 🇪🇨 y Argentina 🇦🇷</span></div></div>
+    </div>
+    <form class="form rv" id="formContacto" novalidate>
+      <label>Nombre<input type="text" id="fNombre" autocomplete="name" required></label>
+      <label>Teléfono o correo<input type="text" id="fContacto" autocomplete="email" required></label>
+      <label>Me interesa<select id="fInteres"><option>Probar el sistema para ferretería</option><option>Un plan o precio</option><option>Un programa a medida</option><option>Otra consulta</option></select></label>
+      <label>Mensaje<textarea id="fMensaje" placeholder="Cuéntenos brevemente qué necesita"></textarea></label>
+      <input class="hp" type="text" id="fTrampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-btns">
+        <button type="submit" class="btn btn-wa" data-via="wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.2 17.2L2 22l4.9-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a7.400 7.400 0 01-3.700-3.200c-.3-.5.3-.5.8-1.500.1-.2 0-.3 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 00-.9.4 3.700 3.700 0 00-1.100 2.700 6.400 6.400 0 001.300 3.400 14.700 14.700 0 005.700 5c2.100.9 2.900 1 3.900.8a3.200 3.200 0 002.100-1.500 2.600 2.600 0 00.2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg> Enviar por WhatsApp</button>
+        <button type="submit" class="btn btn-ghost" data-via="mail">Enviar por correo</button>
+      </div>
+      <small id="fAviso">El mensaje se abre listo para enviar en WhatsApp o en su correo.</small>
+    </form>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>Empiece a facturar sin complicaciones</h2>
+    <p>30 facturas gratis para probar. Sin compromiso.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-wa" href="https://wa.me/5491140807055" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.2 17.2L2 22l4.9-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a7.400 7.400 0 01-3.700-3.200c-.3-.5.3-.5.8-1.500.1-.2 0-.3 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 00-.9.4 3.700 3.700 0 00-1.100 2.700 6.400 6.400 0 001.300 3.400 14.700 14.700 0 005.700 5c2.100.9 2.900 1 3.900.8a3.200 3.200 0 002.100-1.500 2.600 2.600 0 00.2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg> Hablar por WhatsApp</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><div class="footer-brand">ANUAR SISTEMAS</div><div class="footer-note">anuarsistemas.com</div><div class="footer-note">Presencia en Argentina 🇦🇷 y Ecuador 🇪🇨</div></div>
+    <nav aria-label="Pie"><a href="#programa">Programa</a><a href="#funciones">Funciones</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <div class="footer-note">© <span id="anio">2026</span> Anuar Sistemas<br>Atención: lunes a sábado, 8 a 12 hs</div>
+  </div>
+</footer>
+
+<a class="wa-flotante" href="https://wa.me/5491140807055" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.2 17.2L2 22l4.9-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a7.400 7.400 0 01-3.700-3.200c-.3-.5.3-.5.8-1.500.1-.2 0-.3 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 00-.9.4 3.700 3.700 0 00-1.100 2.700 6.400 6.400 0 001.300 3.400 14.700 14.700 0 005.700 5c2.100.9 2.900 1 3.900.8a3.200 3.200 0 002.100-1.500 2.600 2.600 0 00.2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg></a>
 </body>
 </html>
