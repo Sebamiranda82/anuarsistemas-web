@@ -258,3 +258,4 @@ html:not(.js) .rv{opacity:1;transform:none;}
 .hero-solo .hero-grid{grid-template-columns:1fr;}
 .hero-solo .hero-sub{max-width:60ch;}
 .hero-cta .bandera,.navlink .bandera{width:18px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;box-shadow:0 0 0 1px rgba(0,0,0,.25);}
+.hz-plan.destacado::before{content:'Full';}
