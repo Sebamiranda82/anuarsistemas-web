@@ -12,7 +12,7 @@
     var cont = document.getElementById('herrajes-planes'); if (!cont) return;
     cont.innerHTML = (d.planes || []).map(function (p, i) {
       var mensualAnual = p.precioAnual / 12, desc = Math.round((1 - p.precioAnual / (p.precioMensual * 12)) * 100);
-      var msg = encodeURIComponent('Hola, quiero consultar por Herrajes El Sirio, ' + p.nombre + '.');
+      var msg = encodeURIComponent('Hola, quiero consultar por el sistema para casa de herrajes, ' + p.nombre + '.');
       return '<div class="plan-card hz-plan' + (i === d.planes.length - 1 ? ' destacado' : '') + '">'
         + '<div class="plan-nombre">' + esc(p.nombre) + '</div>'
         + '<div class="plan-precio">' + ars(p.precioMensual) + '<span class="plan-mes">/mes ' + esc(d.ivaTexto || '') + '</span></div>'
