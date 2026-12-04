@@ -249,3 +249,12 @@ html:not(.js) .rv{opacity:1;transform:none;}
 .hz-prueba a{color:var(--rust);font-weight:600;}
 @media (max-width:700px){#herrajes-planes{grid-template-columns:1fr;}}
 .pais .bandera{width:18px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;box-shadow:0 0 0 1px rgba(0,0,0,.2);}
+
+/* ── TRES PÁGINAS (PAGINAS_V1) ── */
+.paises{display:grid;gap:18px;}
+.pais-card{display:block;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease;}
+.pais-card:hover{transform:translateY(-3px);box-shadow:var(--sombra);}
+.pais-card .btn{margin-top:6px;}
+.hero-solo .hero-grid{grid-template-columns:1fr;}
+.hero-solo .hero-sub{max-width:60ch;}
+.hero-cta .bandera,.navlink .bandera{width:18px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;box-shadow:0 0 0 1px rgba(0,0,0,.25);}

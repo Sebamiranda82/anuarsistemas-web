@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anuar Sistemas — Facturación electrónica SRI para ferreterías y Pymes</title>
-<meta name="description" content="Programas de gestión y facturación electrónica: sistema para ferreterías y Pymes de Ecuador (SRI) y sistema para casas de herrajes de Argentina (ARCA). Prueba gratuita. Soporte humano.">
+<title>Anuar Sistemas — Programas de gestión y facturación electrónica para Ecuador y Argentina</title>
+<meta name="description" content="Anuar Sistemas desarrolla programas de gestión y facturación electrónica en Ecuador (SRI) y Argentina (ARCA), y sistemas a medida. Soporte humano.">
 <link rel="canonical" href="https://anuarsistemas.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Anuar Sistemas — Facturación electrónica SRI para ferreterías y Pymes">
-<meta property="og:description" content="Facture sin complicaciones. Pruebe 30 facturas gratis. Soporte humano.">
+<meta property="og:title" content="Anuar Sistemas — Programas de gestión y facturación electrónica para Ecuador y Argentina">
+<meta property="og:description" content="Anuar Sistemas desarrolla programas de gestión y facturación electrónica en Ecuador (SRI) y Argentina (ARCA), y sistemas a medida. Soporte humano.">
 <meta property="og:url" content="https://anuarsistemas.com/">
 <meta property="og:image" content="https://anuarsistemas.com/img/og-anuar.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,12 +19,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="landing.css">
 <link rel="stylesheet" href="tema-claro.css">
-<link rel="stylesheet" href="funciones-precios.css">
 <script>document.documentElement.className+=' js';</script>
 <script src="tema-toggle.js"></script>
-<script src="funciones-precios.js" defer></script>
 <script src="landing.js" defer></script>
-<script src="herrajes-planes.js" defer></script><!-- HERRAJES_WEB_V1 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Anuar Sistemas","url":"https://anuarsistemas.com","logo":"https://anuarsistemas.com/logo-anuar.png","email":"contacto@anuarsistemas.com","telephone":"+5491140807055","areaServed":["EC","AR"]}</script>
 </head>
 <body>
@@ -32,18 +29,16 @@
 
 <header class="nav">
   <div class="wrap">
-    <a href="#top" class="brand"><img src="logo-anuar.png" alt="" width="32" height="32">ANUAR <span>SISTEMAS</span></a>
+    <a href="index.html" class="brand"><img src="logo-anuar.png" alt="" width="32" height="32">ANUAR <span>SISTEMAS</span></a>
     <nav class="nav-links" id="menu" aria-label="Principal">
-      <a href="#programa" class="navlink">Programa</a>
-      <a href="#funciones" class="navlink">Funciones</a>
-      <a href="#como" class="navlink">Cómo empezar</a>
-      <a href="#planes" class="navlink">Planes</a>
-      <a href="#herrajes" class="navlink">Herrajes</a>
-      <a href="#preguntas" class="navlink">Preguntas</a>
+      <a href="ecuador.html" class="navlink"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#EF3340"/></svg> Ecuador</a>
+      <a href="argentina.html" class="navlink"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Argentina"><rect width="30" height="20" fill="#74ACDF"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><circle cx="15" cy="10" r="2" fill="#F6B40E"/></svg> Argentina</a>
+      <a href="#trayectoria" class="navlink">Trayectoria</a>
+      <a href="#medida" class="navlink">A medida</a>
       <a href="#contacto" class="navlink">Contacto</a>
     </nav>
     <div class="nav-der">
-      <a class="btn btn-primary btn-sm nav-cta" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Probar gratis</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contacto">Contacto</a>
       <button id="btnTemaAnuar" onclick="toggleTemaAnuar()" aria-label="Cambiar entre modo claro y oscuro">🌙</button>
       <button class="nav-toggle" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
     </div>
@@ -55,85 +50,22 @@
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow">Guayaquil, Ecuador</div>
-      <h1>Facture su ferretería <em>sin complicaciones</em></h1>
-      <p class="hero-sub">Facturación electrónica SRI, inventario, clientes y vendedores en un solo sistema. Desde el celular o la computadora.</p>
+      <h1>Programas de gestión y <em>facturación electrónica</em></h1>
+      <p class="hero-sub">Desarrollamos sistemas de gestión para Pymes y emprendedores. También hacemos sistemas a medida.</p>
       <div class="chips">
-        <span class="chip"><i>✓</i>30 facturas gratis</span>
+        <span class="chip"><i>✓</i>Desde 2004</span>
         <span class="chip"><i>✓</i>Soporte humano</span>
-        <span class="chip"><i>✓</i>Negocio Popular y RIMPE</span>
+        <span class="chip"><i>✓</i>Ecuador y Argentina</span>
+        <span class="chip"><i>✓</i>Sistemas a medida</span>
       </div>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-ghost" href="#funciones">Ver funciones</a>
+        <a class="btn btn-ghost" href="#medida">Pedir un sistema a medida</a>
       </div>
       <p class="hero-support">🧑 Soporte humano. No robot, no agente, no IA</p>
     </div>
-    <div class="mock">
-      <span class="mock-label">Comercio de demostración</span>
-      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>ferreteria.anuarsistemas.com</span></div>
-        <img src="img/app-presupuesto-pc.webp" width="1500" height="1055" alt="Pantalla de presupuesto y factura del sistema, en la computadora"></div>
-      <div class="phone"><img src="img/app-menu-cel.webp" width="560" height="1212" alt="Menú del sistema en el celular"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="programa">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-eyebrow">Programas</div><h2 class="sec-title">Nuestros programas</h2><p class="sec-lead">Cada programa está pensado para un rubro y un país: facturación electrónica SRI en Ecuador y ARCA en Argentina.</p></div>
-    <div class="grid grid-3">
-      <div class="tag rv"><span class="tag-code">SIS-001 / FERRETERÍA<span class="pais"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#EF3340"/></svg>Ecuador</span></span><div class="tag-name">Sistema para Ferretería (y rubros afines)</div><p class="tag-desc">Facturación SRI, productos, clientes, inventario y vendedores. Pruébelo ahora con la demo en vivo.</p><a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo GRATIS</a></div>
-      <div class="tag rv"><span class="tag-code">SIS-002 / HERRAJES<span class="pais"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Argentina"><rect width="30" height="20" fill="#74ACDF"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><circle cx="15" cy="10" r="2" fill="#F6B40E"/></svg>Argentina</span></span><div class="tag-name">Sistema para casa de herrajes</div><p class="tag-desc">Pedidos, clientes, artículos y proveedores con facturación electrónica ARCA. Prueba gratuita de 30 días.</p><a class="btn btn-primary" href="#herrajes">Ver el sistema y sus planes</a></div>
-      <div class="tag rv"><span class="tag-code">SIS-00X / A MEDIDA</span><div class="tag-name">Programa a medida</div><p class="tag-desc">¿Su negocio necesita algo distinto? Lo desarrollamos según su forma de trabajar.</p><a class="btn btn-ghost" href="#contacto">Cuéntenos su idea</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="funciones">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-eyebrow">Funciones · Ferretería (Ecuador)</div><h2 class="sec-title">Todo lo que necesita para vender y facturar</h2><p class="sec-lead">Doce funciones para llevar su negocio en un solo sistema.</p></div>
-    <div class="grid grid-3">
-      <article class="feat rv"><span class="feat-n">01</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></div><h3>Facturación electrónica SRI</h3><p>Emite facturas autorizadas por el SRI, con clave de acceso y envío automático.</p></article>
-      <article class="feat rv"><span class="feat-n">02</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h7l4 4v11H8z"/><path d="M5 7v14h11"/></svg></div><h3>Todos los comprobantes</h3><p>Proforma, factura, nota de crédito, nota de débito, guía de remisión y retención.</p></article>
-      <article class="feat rv"><span class="feat-n">03</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg></div><h3>Productos y precios</h3><p>Catálogo con código, stock y precio. El precio con IVA se calcula solo.</p></article>
-      <article class="feat rv"><span class="feat-n">04</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M7 9v6M11 9v6M15 9v6"/></svg></div><h3>Código de barras<span class="badge">Plan Full</span></h3><p>Escanee con la cámara del celular o con pistola lectora.</p></article>
-      <article class="feat rv"><span class="feat-n">05</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3>Clientes con RUC</h3><p>Escriba el RUC o la cédula y los datos del cliente se completan.</p></article>
-      <article class="feat rv"><span class="feat-n">06</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Inventario</h3><p>Cada venta descuenta stock. Ajustes manuales de ingreso y egreso cuando los necesite.</p></article>
-      <article class="feat rv"><span class="feat-n">07</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/></svg></div><h3>Compras y proveedores<span class="badge">Plan Full</span></h3><p>Registre facturas de compra y controle el inventario completo.</p></article>
-      <article class="feat rv"><span class="feat-n">08</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.3 1.2-2 2.5-2s2.5.7 2.5 2-1.2 1.8-2.5 2-2.5.7-2.5 2 1.2 2 2.5 2 2.5-.7 2.5-2"/></svg></div><h3>Vendedores y comisiones</h3><p>Asigne ventas a cada vendedor y consulte su comisión.</p></article>
-      <article class="feat rv"><span class="feat-n">09</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div><h3>Usuarios y roles</h3><p>Cada persona con su acceso. Registro de actividad en el plan Full.</p></article>
-      <article class="feat rv"><span class="feat-n">10</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Impresión y envío</h3><p>Imprima en A4 o ticket, o envíe el PDF por correo o WhatsApp.</p></article>
-      <article class="feat rv"><span class="feat-n">11</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0120 0M5 13a10 10 0 0114 0M8.5 16.5a5 5 0 017 0"/><path d="M4 4l16 16"/></svg></div><h3>Facture sin Internet<span class="badge">Plan Full</span></h3><p>Siga vendiendo si se corta la conexión y sincronice después.</p></article>
-      <article class="feat rv"><span class="feat-n">12</span><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><h3>Reportes</h3><p>Consulte la información de su negocio para decidir con datos.</p></article>
-    </div>
-    <div class="panel rv"><h3>Incluido en todos los planes</h3><div id="lista-funciones"></div></div>
-  </div>
-</section>
-
-<section class="section" id="pantallas">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-eyebrow">Así se ve · Ferretería (Ecuador)</div><h2 class="sec-title">Pantallas reales del sistema</h2><p class="sec-lead">Capturas del programa con datos de demostración.</p></div>
-    <div class="show rv">
-      <div class="show-txt"><h3>Presupuesto que se convierte en factura</h3><p>Arme el presupuesto con el cliente y, cuando lo acepta, pásalo a factura sin volver a cargar nada.</p><ul><li>Datos del cliente por RUC o cédula</li><li>Precio con IVA automático</li><li>PDF por correo o WhatsApp</li></ul></div>
-      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>Presupuesto</span></div><img src="img/app-presupuesto-pc.webp" width="1500" height="1055" loading="lazy" alt="Presupuesto en la computadora"></div>
-    </div>
-    <div class="show rev rv">
-      <div class="show-txt"><h3>Productos y stock a la vista</h3><p>Busque, filtre y controle el stock de su catálogo desde cualquier pantalla.</p><ul><li>Código, precio y existencias</li><li>Lector de código de barras (plan Full)</li></ul></div>
-      <div class="browser"><div class="browser-bar"><b></b><b></b><b></b><span>Productos</span></div><img src="img/app-productos-pc.webp" width="1500" height="938" loading="lazy" alt="Lista de productos en la computadora"></div>
-    </div>
-    <div class="show rv">
-      <div class="show-txt"><h3>En el celular, con una barra a mano</h3><p>Una barra inferior fija lleva a Inicio, Productos, Facturar y Clientes con un toque. El resto está en «Más».</p><ul><li>Pensado para usar con una mano</li><li>Modo claro u oscuro</li></ul></div>
-      <div class="duo"><div class="phone"><img src="img/app-productos-cel.webp" width="560" height="1212" loading="lazy" alt="Productos en el celular"></div><div class="phone"><img src="img/app-mas-cel.webp" width="560" height="1212" loading="lazy" alt="Menú Más en el celular"></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="como">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-eyebrow">Cómo empezar</div><h2 class="sec-title">En tres pasos</h2></div>
-    <div class="grid grid-3">
-      <div class="paso rv"><div class="paso-n">1</div><h3>Pruebe gratis</h3><p>Mire la demo o cree su cuenta: 30 facturas en 30 días para probar con su negocio.</p></div>
-      <div class="paso rv"><div class="paso-n">2</div><h3>Cargue sus datos</h3><p>Productos y clientes, desde un archivo Excel o a mano.</p></div>
-      <div class="paso rv"><div class="paso-n">3</div><h3>Empiece a facturar</h3><p>Emita su primera factura electrónica. Si necesita ayuda, le respondemos personas.</p></div>
+    <div class="paises">
+      <a class="tag rv pais-card" href="ecuador.html"><span class="tag-code">SIS-001 / FERRETERÍA<span class="pais"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#EF3340"/></svg>Ecuador</span></span><div class="tag-name">Sistema para Ferretería (y rubros afines)</div><p class="tag-desc">Facturación SRI, productos, clientes, inventario y vendedores.</p><span class="btn btn-primary">Ver programas en Ecuador</span></a>
+      <a class="tag rv pais-card" href="argentina.html"><span class="tag-code">SIS-002 / HERRAJES<span class="pais"><svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Argentina"><rect width="30" height="20" fill="#74ACDF"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><circle cx="15" cy="10" r="2" fill="#F6B40E"/></svg>Argentina</span></span><div class="tag-name">Sistema para casa de herrajes</div><p class="tag-desc">Pedidos, clientes, artículos y proveedores con facturación electrónica ARCA.</p><span class="btn btn-primary">Ver programas en Argentina</span></a>
     </div>
   </div>
 </section>
@@ -155,31 +87,12 @@
   </div>
 </section>
 
-<section class="section" id="planes">
+<section class="section" id="medida">
   <div class="wrap">
-    <div class="sec-head centrado"><div class="sec-eyebrow">Planes · Ferretería (Ecuador)</div><h2 class="sec-title">Un plan para cada tamaño de negocio</h2><p class="sec-lead">Pago anual. Empiece gratis.</p></div>
-    <div id="lista-planes"></div>
-    <p class="nota-precios">Precios en USD por año, con IVA incluido</p>
-  </div>
-</section>
-
-<section class="section" id="herrajes">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-eyebrow">Casa de herrajes · Argentina</div><h2 class="sec-title">Gestión y facturación electrónica ARCA para su negocio</h2><p class="sec-lead">Un sistema para vender, controlar pedidos y facturar, pensado para su uso dentro de Argentina.</p></div>
-    <div class="grid grid-3">
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Facturación electrónica ARCA</h3><p>Emita comprobantes con ARCA desde el sistema.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Pedidos, clientes, artículos y proveedores</h3><p>Todo el movimiento del negocio en un solo lugar.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Listas de precios de proveedores</h3><p>Cargue las listas de sus proveedores desde Excel o PDF.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Catálogo público</h3><p>Muestre sus artículos a sus clientes en un catálogo en línea.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Factura rápida con Mercado Pago <span class="badge">Plan Full</span></h3><p>Facture y registre el cobro con Mercado Pago.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Precios por WhatsApp <span class="badge">Plan Full</span></h3><p>Envíe los precios a cada cliente, con zonas.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Lector de códigos de barras <span class="badge">Plan Full</span></h3><p>Cargue artículos escaneando el código.</p></article>
-      <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></div><h3>Usuarios y plan a la vista</h3><p>Hasta 2 usuarios en Estándar y 5 en Full con permisos por módulo. La pantalla «Mi plan» muestra el uso del mes.</p></article>
+    <div class="medida rv">
+      <div><h2>¿Necesita algo que no existe? Lo hacemos a medida.</h2><p>Desarrollamos sistemas de gestión para Pymes y emprendedores, con la tecnología que su negocio necesita.</p></div>
+      <div><ul><li>Sistemas de facturación y gestión</li><li>Complementos para Excel y Access</li><li>Sitios y aplicaciones web</li></ul><p><a class="btn btn-primary" href="#contacto" style="margin-top:8px">Pedir presupuesto</a></p></div>
     </div>
-    <div class="sec-head centrado" style="margin-top:56px;margin-bottom:28px"><div class="sec-eyebrow">Planes · Casa de herrajes</div><h3 class="sec-title" style="font-size:1.5rem">Precios en pesos argentinos</h3><p class="sec-lead">El pago anual tiene descuento. Para cambiar de plan escríbanos y lo coordinamos.</p></div>
-    <div id="herrajes-planes"></div>
-    <p class="hz-prueba" id="herrajes-prueba"></p>
-    <div style="text-align:center;margin-top:24px"><a class="btn btn-primary" href="https://herrajes.anuarsistemas.com" target="_blank" rel="noopener">Abrir la aplicación para casa de herrajes</a></div>
   </div>
 </section>
 
@@ -187,24 +100,8 @@
   <div class="wrap">
     <div class="sec-head centrado"><div class="sec-eyebrow">Preguntas</div><h2 class="sec-title">Preguntas frecuentes</h2></div>
     <div class="faq">
-      <details class="rv"><summary>¿Puedo probarlo antes de pagar?</summary><p>Sí. Hay una demo en vivo gratuita y un plan Gratis de 30 facturas en 30 días para probar con su propio negocio.</p></details>
-      <details class="rv"><summary>¿Las facturas del sistema para ferretería quedan autorizadas por el SRI?</summary><p>Sí. El sistema emite facturación electrónica y trabaja con el SRI de Ecuador.</p></details>
-      <details class="rv"><summary>¿Funciona en el celular y en la computadora?</summary><p>Sí. Se usa desde el navegador, en el celular o en la computadora, con la misma información en ambos.</p></details>
-      <details class="rv"><summary>¿Puedo facturar sin Internet?</summary><p>Sí, con el plan Full: puede seguir emitiendo y se sincroniza cuando vuelve la conexión.</p></details>
-      <details class="rv"><summary>¿Cuánto cuesta y qué incluyen los precios?</summary><p>Los planes son anuales y los precios incluyen IVA. Los valores vigentes están en la sección Planes.</p></details>
-      <details class="rv"><summary>¿El sistema para casa de herrajes emite facturas electrónicas con ARCA?</summary><p>Sí, el sistema para casa de herrajes emite facturación electrónica ARCA. La cantidad de comprobantes por mes depende del plan.</p></details>
-      <details class="rv"><summary>¿Cómo contrato un plan del sistema para casa de herrajes?</summary><p>Hay una prueba gratuita. Para contratar o cambiar de plan escríbanos por WhatsApp o correo y lo coordinamos con usted: todavía no hay cobro automático de suscripciones.</p></details>
       <details class="rv"><summary>¿Hay soporte?</summary><p>Sí, soporte humano: atendemos personalmente de lunes a sábado, de 8 a 12 hs, por WhatsApp o correo.</p></details>
       <details class="rv"><summary>¿Hacen programas a medida?</summary><p>Sí. Además de los programas listos, desarrollamos sistemas a medida para Pymes y emprendedores.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="medida">
-  <div class="wrap">
-    <div class="medida rv">
-      <div><h2>¿Necesita algo que no existe? Lo hacemos a medida.</h2><p>Desarrollamos sistemas de gestión para Pymes y emprendedores, con la tecnología que su negocio necesita.</p></div>
-      <div><ul><li>Sistemas de facturación y gestión</li><li>Complementos para Excel y Access</li><li>Sitios y aplicaciones web</li></ul><p><a class="btn btn-primary" href="#contacto" style="margin-top:8px">Pedir presupuesto</a></p></div>
     </div>
   </div>
 </section>
@@ -222,7 +119,7 @@
     <form class="form rv" id="formContacto" novalidate>
       <label>Nombre<input type="text" id="fNombre" autocomplete="name" required></label>
       <label>Teléfono o correo<input type="text" id="fContacto" autocomplete="email" required></label>
-      <label>Me interesa<select id="fInteres"><option>Probar el sistema para ferretería</option><option>Un plan o precio</option><option>Un programa a medida</option><option>Otra consulta</option></select></label>
+      <label>Me interesa<select id="fInteres"><option>Probar el sistema para ferretería (Ecuador)</option><option>Probar el sistema para casa de herrajes (Argentina)</option><option>Un plan o precio</option><option>Un programa a medida</option><option>Otra consulta</option></select></label>
       <label>Mensaje<textarea id="fMensaje" placeholder="Cuéntenos brevemente qué necesita"></textarea></label>
       <input class="hp" type="text" id="fTrampa" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-btns">
@@ -233,20 +130,12 @@
     </form>
   </div>
 </section>
-
-<section class="cierre">
-  <div class="wrap">
-    <h2>Empiece a facturar sin complicaciones</h2>
-    <p>30 facturas gratis para probar. Sin compromiso.</p>
-    <div class="hero-cta"><a class="btn btn-primary" href="https://ferreteria.anuarsistemas.com/?demo=1" target="_blank" rel="noopener">Ver demo en vivo gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-wa" href="https://wa.me/5491140807055" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.2 17.2L2 22l4.9-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a7.400 7.400 0 01-3.700-3.200c-.3-.5.3-.5.8-1.500.1-.2 0-.3 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 00-.9.4 3.700 3.700 0 00-1.100 2.700 6.400 6.400 0 001.300 3.400 14.700 14.700 0 005.700 5c2.100.9 2.900 1 3.900.8a3.200 3.200 0 002.100-1.500 2.600 2.600 0 00.2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg> Hablar por WhatsApp</a></div>
-  </div>
-</section>
 </main>
 
 <footer>
   <div class="wrap foot">
     <div><div class="footer-brand">ANUAR SISTEMAS</div><div class="footer-note">anuarsistemas.com</div><div class="footer-note">Presencia en Argentina 🇦🇷 y Ecuador 🇪🇨</div></div>
-    <nav aria-label="Pie"><a href="#programa">Programa</a><a href="#funciones">Funciones</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Pie"><a href="ecuador.html">Ecuador</a><a href="argentina.html">Argentina</a><a href="#trayectoria">Trayectoria</a><a href="#medida">A medida</a><a href="#contacto">Contacto</a></nav>
     <div class="footer-note">© <span id="anio">2026</span> Anuar Sistemas<br>Atención: lunes a sábado, 8 a 12 hs</div>
   </div>
 </footer>
