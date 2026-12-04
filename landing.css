@@ -248,3 +248,4 @@ html:not(.js) .rv{opacity:1;transform:none;}
 .hz-prueba{max-width:820px;margin:22px auto 0;text-align:center;font-size:.92rem;border:1px dashed var(--brass);border-radius:10px;padding:14px 18px;}
 .hz-prueba a{color:var(--rust);font-weight:600;}
 @media (max-width:700px){#herrajes-planes{grid-template-columns:1fr;}}
+.pais .bandera{width:18px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;box-shadow:0 0 0 1px rgba(0,0,0,.2);}
