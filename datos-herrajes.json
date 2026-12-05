@@ -1,7 +1,7 @@
 {
   "_nota": "Datos de planes del sistema para casa de herrajes (Argentina). Son copia de public/api/lib/planes.php del repositorio Herrajes, que es la fuente real: si allá cambia un precio o un límite, se cambia también acá. El equivalente mensual y el % de descuento anual se calculan en la página. Cuando Herrajes publique una ruta pública de planes, esta página pasa a leerla y este archivo se elimina.",
   "moneda": "ARS",
-  "ivaTexto": "+ IVA",
+  "ivaTexto": "final",
   "prueba": { "dias": 30, "comprobantesMes": 30, "usuarios": 2, "nota": "con las funciones del plan Full" },
   "planes": [
     {
