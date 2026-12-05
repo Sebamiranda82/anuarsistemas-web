@@ -2,32 +2,43 @@
   "_nota": "Datos de planes del sistema para casa de herrajes (Argentina). Son copia de public/api/lib/planes.php del repositorio Herrajes, que es la fuente real: si allá cambia un precio o un límite, se cambia también acá. El equivalente mensual y el % de descuento anual se calculan en la página. Cuando Herrajes publique una ruta pública de planes, esta página pasa a leerla y este archivo se elimina.",
   "moneda": "ARS",
   "ivaTexto": "final",
-  "prueba": { "dias": 30, "comprobantesMes": 30, "usuarios": 2, "nota": "con las funciones del plan Full" },
+  "prueba": {
+    "dias": 30,
+    "comprobantesMes": 30,
+    "usuarios": 2,
+    "nota": "con las funciones del plan Full"
+  },
   "planes": [
     {
-      "id": "estandar", "nombre": "Plan Estándar",
-      "precioMensual": 60000, "precioAnual": 648000,
-      "comprobantes": "Hasta 500 comprobantes por mes", "usuarios": "2 usuarios",
+      "id": "estandar",
+      "nombre": "Plan Estándar",
+      "precioMensual": 60000,
+      "precioAnual": 648000,
+      "comprobantes": "Hasta 500 comprobantes por mes",
+      "usuarios": "2 usuarios",
       "incluye": [
         "Facturación electrónica ARCA",
         "Pedidos, clientes, artículos y proveedores",
         "Listas de precios de proveedores (Excel o PDF)",
-        "Catálogo público"
+        "Envío de precios por WhatsApp",
+        "Catálogo público",
+        "Impresión A4 y ticket"
       ],
       "noIncluye": [
         "Factura rápida con Mercado Pago",
-        "Envío de precios por WhatsApp",
         "Lector de códigos de barras"
       ]
     },
     {
-      "id": "full", "nombre": "Plan Full",
-      "precioMensual": 120000, "precioAnual": 1296000,
-      "comprobantes": "Comprobantes ilimitados", "usuarios": "5 usuarios, con permisos por módulo",
+      "id": "full",
+      "nombre": "Plan Full",
+      "precioMensual": 120000,
+      "precioAnual": 1296000,
+      "comprobantes": "Comprobantes ilimitados",
+      "usuarios": "5 usuarios, con permisos por módulo",
       "incluye": [
         "Todo lo del plan Estándar",
         "Factura rápida con cobros de Mercado Pago",
-        "Envío de precios por WhatsApp a cada cliente (con zonas)",
         "Lector de códigos de barras"
       ],
       "noIncluye": []
