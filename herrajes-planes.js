@@ -3,7 +3,7 @@
    Los importes mensuales equivalentes y el % de descuento anual se CALCULAN desde mensual y anual (no se escriben a mano).
    Estilo: reutiliza las clases de funciones-precios.css (.plan-card, .plan-nombre, …) y las de landing.css. */
 (function () {
-  var WA = '5491140807055', APP = 'https://herrajes.anuarsistemas.com';
+  var WA = (document.body.getAttribute('data-wa') || ''), APP = 'https://herrajes.anuarsistemas.com';
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function ars(n) { return '$' + Math.round(n).toLocaleString('es-AR'); }
   function lista(cls, arr) { return '<ul class="' + cls + '">' + arr.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>'; }

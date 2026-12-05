@@ -7,9 +7,13 @@
    1 dic 2026
 ══════════════════════════════ */
 (function(){
-  var WA='5491140807055', MAIL='contacto@anuarsistemas.com';
+  var WA=(document.body.getAttribute('data-wa')||''), MAIL='contacto@anuarsistemas.com';
   var $=function(s,r){return (r||document).querySelector(s);};
   function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+  /* botón flotante de WhatsApp: toma el número de la página (<body data-wa>); sin número, se oculta */
+  var wf=$('.wa-flotante'); if(wf){ if(WA) wf.href='https://wa.me/'+WA; else wf.style.display='none'; }
+  document.querySelectorAll('[data-wa-link]').forEach(function(x){ if(WA) x.href='https://wa.me/'+WA; else x.style.display='none'; });
 
   /* menú móvil */
   var btn=$('#btnMenu'), menu=$('#menu');
@@ -73,7 +77,7 @@
       av.style.color='';av.textContent='El mensaje se abre listo para enviar en WhatsApp o en su correo.';
       var txt='Hola, soy '+n+'.\nMe interesa: '+i+'.\n'+(m?m+'\n':'')+'Contacto: '+c;
       if(via==='mail') location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Consulta desde la web — '+i)+'&body='+encodeURIComponent(txt);
-      else window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank','noopener');
+      else if(WA) window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank','noopener');
     });
   }
 })();
