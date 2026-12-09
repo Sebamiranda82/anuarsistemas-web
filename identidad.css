@@ -1,0 +1,22 @@
+/* IDENTIDAD_V1 — identidad visual de Anuar Sistemas: UNA sola hoja para todas las páginas del sitio.
+   · Fuente normal del sistema (Arial / Tahoma), sin fuentes de internet.
+   · Colores sobrios: azul marino y gris. Sin naranja ni dorado en textos.
+   Se carga al final (después de landing.css y tema-claro.css). Para cambiar la marca se tocan solo estas variables. */
+html[data-theme="light"]{
+  --rust:#22405F;       /* acento principal (antes naranja) */
+  --rust-dim:#16304A;
+  --brass:#4A5B6E;      /* textos pequeños de apoyo (antes dorado) */
+  --on-rust:#FFFFFF;    /* texto sobre botones y etiquetas de acento */
+}
+html, body, body *:not(svg):not(svg *){
+  font-family:Arial, Helvetica, Tahoma, Verdana, sans-serif !important;
+}
+h1, h2, h3, .brand, .sec-title, .tag-name, .feat h3, .panel h3, .show h3, .paso-n, .cifra b, .medida h2, .cierre h2, .paso h3{
+  font-weight:700 !important; letter-spacing:0 !important;
+}
+h1 em, .log-total, .testi blockquote{ font-style:normal !important; font-weight:700 !important; }
+h1 em, .log-total{ color:var(--rust) !important; }
+.brand span{ color:inherit !important; }
+.brand img{ width:40px !important; height:40px !important; border-radius:8px; object-fit:cover; }
+.btn-primary{ box-shadow:0 8px 22px rgba(34,64,95,.25) !important; }
+.beneficio-pill{ color:#4A5B6E !important; border-color:rgba(34,64,95,.35) !important; background:rgba(34,64,95,.07) !important; }
