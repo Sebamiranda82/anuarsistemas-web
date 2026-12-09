@@ -20,3 +20,7 @@ h1 em, .log-total{ color:var(--rust) !important; }
 .brand img{ width:40px !important; height:40px !important; border-radius:8px; object-fit:cover; }
 .btn-primary{ box-shadow:0 8px 22px rgba(34,64,95,.25) !important; }
 .beneficio-pill{ color:#4A5B6E !important; border-color:rgba(34,64,95,.35) !important; background:rgba(34,64,95,.07) !important; }
+
+/* WhatsApp flotante: ícono blanco sobre verde, sombra suave (antes oscuro y sucio) */
+.wa-flotante{ color:#FFFFFF !important; background:#25D366 !important; box-shadow:0 4px 14px rgba(0,0,0,.22) !important; }
+.wa-flotante svg{ width:30px !important; height:30px !important; }
